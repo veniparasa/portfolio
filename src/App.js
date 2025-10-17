@@ -1,24 +1,34 @@
-import logo from './logo.svg';
-import './App.css';
+import React from "react";
+
+import Home from "./components/Home";
+import About from "./components/About";
+import Education from "./components/Education";
+import Languages from "./components/Languages";
+import Skills from "./components/Skills";
+import Projects from "./components/Projects";
+import Internships from "./components/Internships";
+import Certifications from "./components/Certifications";
+import Workshops from "./components/Workshops";
+
+import "./App.css";
 
 function App() {
   return (
-    <div className="App">
-      <header className="App-header">
-        <img src={logo} className="App-logo" alt="logo" />
-        <p>
-          Edit <code>src/App.js</code> and save to reload.
-        </p>
-        <a
-          className="App-link"
-          href="https://reactjs.org"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Learn React
-        </a>
-      </header>
-    </div>
+    <>
+     
+      <main>
+        <Home />           {/* Intro */}
+        <About />          {/* About Me */}
+        
+        <Education />      {/* Academic Background */}
+        <Skills />         {/* Technical Skills */}
+        <Projects />       {/* Projects */}
+        <Internships />    {/* Internships */}
+        <Certifications /> {/* Certificates */}
+        <Workshops />      {/* Conferences */}
+        <Languages />      {/* Languages */}
+      </main>
+    </>
   );
 }
 

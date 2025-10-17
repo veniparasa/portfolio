@@ -1,38 +1,59 @@
-.App {
-  text-align: center;
+/* Center the entire content */
+body {
+  margin: 0;
+  background-color: #f4f6f8;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
 }
 
-.App-logo {
-  height: 40vmin;
-  pointer-events: none;
+/* Each section (About, Education, etc.) */
+section {
+  background-color: #fff;
+  max-width: 900px;
+  margin: 30px auto;
+  padding: 25px;
+  border-radius: 12px;
+  box-shadow: 0px 4px 12px rgba(0, 0, 0, 0.08);
 }
 
-@media (prefers-reduced-motion: no-preference) {
-  .App-logo {
-    animation: App-logo-spin infinite 20s linear;
-  }
+/* Section headings */
+section h2 {
+  color: #1a237e;
+  border-bottom: 2px solid #1a237e;
+  padding-bottom: 6px;
+  margin-bottom: 15px;
 }
 
-.App-header {
-  background-color: #282c34;
-  min-height: 100vh;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  font-size: calc(10px + 2vmin);
+/* Paragraph text */
+section p {
+  color: #333;
+  line-height: 1.6;
+}
+
+/* Profile header (blue top section) */
+.header {
+  background: linear-gradient(135deg, #1a237e, #0d47a1);
   color: white;
+  text-align: center;
+  padding: 60px 20px;
 }
 
-.App-link {
-  color: #61dafb;
+.header h1 {
+  font-size: 2rem;
+  font-weight: 700;
 }
 
-@keyframes App-logo-spin {
-  from {
-    transform: rotate(0deg);
-  }
-  to {
-    transform: rotate(360deg);
-  }
+.header h3 {
+  font-weight: 400;
+  margin: 10px 0 20px;
+}
+
+.header a {
+  color: #ffeb3b;
+  margin: 0 10px;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+.header a:hover {
+  text-decoration: underline;
 }
