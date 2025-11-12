@@ -26,6 +26,15 @@ function Projects() {
           tasks effectively with a clean interface.
         </p>
       </div>
+      <div>
+        <h3>OvaryVision(React&Opencv)</h3>
+          <p>
+            Developed a web-based Polycystic Ovarian Disease detection system using React and OpenCV, 
+            applying Hough Circle Detection to identify ovarian follicles from ultrasound images
+          </p>
+
+        
+      </div>
     </section>
   );
 }

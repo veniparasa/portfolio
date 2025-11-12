@@ -7,9 +7,22 @@ function Home() {
       <h3>AI & Data Science Student | KL University</h3>
       <p>
         <a href="mailto:samudraveniparasa@gmail.com">Email</a> |{" "}
-        <a href="https://linkedin.com/in/samudraveniparasa" target="_blank" rel="noreferrer">LinkedIn</a> |{" "}
-        <a href="https://github.com/samudraveniparasa" target="_blank" rel="noreferrer">GitHub</a> |{" "}
-        <span>+91 9182488433</span>
+        <a
+          href="https://www.linkedin.com/in/samudra-veni-parasa-a831672a6/"
+          target="_blank"
+          rel="noreferrer"
+        >
+          LinkedIn
+        </a>{" "}
+        |{" "}
+        <a
+          href="https://github.com/veniparasa"
+          target="_blank"
+          rel="noreferrer"
+        >
+          GitHub
+        </a>{" "}
+        | <span>+91 91824 88433</span>
       </p>
     </div>
   );

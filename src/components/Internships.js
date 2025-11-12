@@ -8,7 +8,7 @@ function Internships() {
           Sep 2024)
         </li>
         <li>
-          <strong>AWS Data Engineering Training</strong> (Jul – Sep 2025)
+          <strong>Java Full Stack Developer Virtual Internship</strong> (Oct – Nov 2025)
         </li>
       </ul>
     </section>
