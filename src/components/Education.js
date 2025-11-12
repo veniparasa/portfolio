@@ -5,8 +5,7 @@ function Education() {
 
       <div className="edu-item">
         <h3>Koneru Lakshmaiah University, Hyderabad</h3>
-        <p>B.Tech in Artificial Intelligence and Data Science (2023 – Present)</p>
-        <p>CGPA: 8.5</p>
+        <p>B.Tech in Artificial Intelligence and Data Science (2023 – Present) — CGPA: 8.5</p>
       </div>
 
       <div className="edu-item">
